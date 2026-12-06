@@ -16,6 +16,7 @@ A collection of hands-on network topologies built and verified in **Cisco Packet
 | 02 | [VLAN and Trunking](./02-vlan-and-trunking) | Multi-switch VLAN segmentation, access ports, static IEEE 802.1Q trunking, Native VLAN modification, Router-on-a-Stick inter-VLAN routing |
 | 03 | [EtherChannel (LACP)](./03-etherchannel-lacp) | Link aggregation via IEEE 802.3ad (LACP), logical `Port-Channel` trunking, Layer 2 redundancy without STP port blocking |
 | 04 | [DHCPv4 and DHCP Relay](./04-dhcpv4-and-relay) | VLSM subnetting (`192.168.1.0/24`), unused port isolation (`VLAN 999`), multi-pool DHCPv4 server, `ip helper-address` relay across routed networks |
+| 05 | [Switch Security Configuration](./05-switch-security-configuration) | VLAN segmentation, secure trunks, port security, DHCP snooping, PortFast and BPDU Guard, unused-port shutdown |
 
 ## Repository Layout
 
@@ -25,6 +26,7 @@ Every lab directory follows a uniform structure for quick review:
 ├── 0X-lab-name/
 │   ├── cisco files/      # Ready-to-run Cisco Packet Tracer (.pkt) topologies
 │   ├── screenshots/      # Logical topology diagrams and CLI verification outputs
+│   ├── docs/             # Completed workshop worksheets and supporting notes (when applicable)
 │   └── README.md         # Lab objectives, configuration breakdown, and test results
 ```
 
@@ -38,5 +40,5 @@ All topologies were validated end-to-end using standard Cisco IOS diagnostic com
 ## How to Run
 
 1. Install **Cisco Packet Tracer** (version 8.2 or newer recommended).
-2. Navigate to any module folder and download the `.pkt` file from the `cisco files/` directory.
+2. Navigate to any module folder and download the .pkt file from the `cisco files/` directory.
 3. Open the file in Packet Tracer — all device configurations are saved to `startup-config` (`copy running-config startup-config`) and ready for inspection.
